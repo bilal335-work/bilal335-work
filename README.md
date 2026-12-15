@@ -1,35 +1,13 @@
 # Muhammad Bilal
 
-**Full-Stack Product Engineer**
+I'm a Full-Stack Developer and Product Engineer. I build web applications and software products from the interface down to APIs, databases, auth, billing and deployment.
 
-I build complete software products, from product interfaces to backend systems, APIs, automation, and infrastructure.
+Most of my work sits around SaaS products, AI automation and API integrations. I mainly use React, Next.js, TypeScript and Node.js, with PostgreSQL, Redis and Supabase on the backend. I also build React Native apps when a product needs a mobile side.
 
-My work includes SaaS platforms, AI tools, browser automation, real-time systems, and cross-platform mobile apps.
+Right now I'm rebuilding my portfolio with a small set of proper projects. Each one has working code, tests, documentation and a live demo. The first one is Milestone, a client delivery portal for agencies and freelancers.
 
-## What I build
+Portfolio: https://bilalworkfolio.me/
+LinkedIn: https://www.linkedin.com/in/muhammad-bilal-product-engineer/
+X: https://x.com/bilalportfolio
 
-- SaaS products and internal platforms
-- AI tools and automation workflows
-- Browser automation and integrations
-- React and TypeScript applications
-- Node.js and NestJS backend systems
-- React Native mobile apps
-- PostgreSQL, Redis, WebSockets, and API integrations
-
-## Selected work
-
-Recent projects include Sermuno, NamazMate, UnitBuzz, Triton, Chrome-MCP, and Ostren.
-
-## Bilal Portfolio
-
-See my projects and product work at:
-
-**[bilalworkfolio.me](https://bilalworkfolio.me/)**
-
-## Connect
-
-**LinkedIn:** [Muhammad Bilal](https://www.linkedin.com/in/muhammad-bilal-product-engineer/)
-
-**Portfolio:** [Bilal Portfolio](https://bilalworkfolio.me/)
-
-**Location:** Pakistan
+Based in Pakistan. Available for remote freelance work.
